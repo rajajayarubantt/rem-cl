@@ -4,6 +4,11 @@
 
 Official implementation of **"Riemannian Equilibrium Propagation for Continual Learning: Mitigating Catastrophic Forgetting via Fisher Manifold Constraints"**.
 
+<div align="center">
+  <img src="assets/architecture.png" width="80%" alt="REM-CL Architecture">
+  <p><em>REM-CL combines Deep Equilibrium Models (implicit differentiation), Riemannian Fisher Manifold preconditioning (geometric optimization), and Elastic Weight Consolidation (physical anchoring) to achieve biologically-plausible continual learning.</em></p>
+</div>
+
 
 ## 🌟 Key Contributions
 
