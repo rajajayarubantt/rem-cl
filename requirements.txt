@@ -1,6 +1,7 @@
 torch==2.1.2
 torchvision==0.16.2
-numpy>=1.24.0
-matplotlib>=3.7.0
-tqdm>=4.65.0
-scipy>=1.10.0
+numpy==1.26.4
+matplotlib==3.8.2
+tqdm==4.66.1
+huggingface_hub==0.20.3
+gradio==4.16.0

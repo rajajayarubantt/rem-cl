@@ -5,6 +5,7 @@ Architecture:
     z* = tanh(W_z @ z* + W_x @ x + b)
     y = W_out @ z* + b_out
 """
+import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -35,23 +36,20 @@ class EquilibriumClassifier(nn.Module):
         self.hidden_dim = hidden_dim
         self.num_classes = num_classes
         
-        # Equilibrium parameters
-        self.W_z = nn.Parameter(torch.randn(hidden_dim, hidden_dim) * 0.01)
-        self.W_x = nn.Parameter(torch.randn(hidden_dim, input_dim) * 0.01)
+        # Dimension-aware initialization (prevents explosion on 3072 inputs)
+        self.W_z = nn.Parameter(torch.randn(hidden_dim, hidden_dim) / np.sqrt(hidden_dim))
+        self.W_x = nn.Parameter(torch.randn(hidden_dim, input_dim) / np.sqrt(input_dim))
         self.b = nn.Parameter(torch.zeros(hidden_dim))
         
-        # Output head
-        self.W_out = nn.Parameter(torch.randn(num_classes, hidden_dim) * 0.01)
+        self.W_out = nn.Parameter(torch.randn(num_classes, hidden_dim) / np.sqrt(hidden_dim))
         self.b_out = nn.Parameter(torch.zeros(num_classes))
         
-        # Equilibrium solver
         self.solver = EquilibriumSolver(
             forward_fn=self._step_fn_no_grad,
             max_iters=fp_iters,
             tol=fp_tol,
         )
         
-        # Initialize with spectral norm < 1 for contraction
         self._init_contractive()
     
     def _init_contractive(self):
