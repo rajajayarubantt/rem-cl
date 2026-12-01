@@ -16,7 +16,7 @@ Official implementation of **"Riemannian Equilibrium Propagation for Continual L
 
 ### 1. Installation
 ```bash
-git clone https://github.com/YOUR_USERNAME/rem-cl.git
+git clone https://github.com/rajajayarubantt/rem-cl.git
 cd rem-cl
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
