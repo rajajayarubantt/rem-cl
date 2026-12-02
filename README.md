@@ -108,23 +108,6 @@ python scripts/train.py --continual \
 4. Martens, J. (2020). *New Insights and Perspectives on the Natural Gradient Method*. JMLR.
 5. Amari, S. (1998). *Natural Gradient Works Efficiently in Learning*. Neural Computation.
 
-## 📝 Citation
-
-If you use REM-CL in your research, please cite:
-
-```bibtex
-@article{rajajayarubant2026remcl,
-  title={Riemannian Equilibrium Propagation for Continual Learning},
-  author={Rajajayaruban T},
-  journal={arXiv preprint arXiv:[Your arXiv ID]},
-  year={2026},
-  eprint={[Your arXiv ID]},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/[Your arXiv ID]}
-}
-```
-
 ## 🐛 Troubleshooting
 
 | Issue | Solution |
