@@ -96,7 +96,7 @@ python scripts/train.py --continual \
 
 ## 🔗 Resources
 
-- **[Interactive Demo](https://huggingface.co/rubandev/rem-cl):** Try REM-CL in your browser
+- **[Interactive Demo](https://huggingface.co/spaces/rubandev/rem-cl-demo):** Try REM-CL in your browser
 - **[Model Checkpoints](https://huggingface.co/rubandev/rem-cl):** Pre-trained weights on CIFAR-100
 - **[Paper](https://arxiv.org/abs/XXXX.XXXXX):** Full mathematical derivation and extended experiments
 
