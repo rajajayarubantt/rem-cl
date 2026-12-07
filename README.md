@@ -113,15 +113,13 @@ python scripts/train.py --continual \
 If you use REM-CL in your research, please cite:
 
 ```bibtex
-@article{rajajayarubant2026remcl,
-  title={Riemannian Equilibrium Propagation for Continual Learning},
-  author={Rajajayaruban T},
-  journal={arXiv preprint arXiv:[Your arXiv ID]},
+@misc{rajajayaruban2026remcl,
+  title={REM-CL: Riemannian Equilibrium Manifolds for Continual Learning},
+  author={Rajajayaruban, T},
   year={2026},
-  eprint={[Your arXiv ID]},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/[Your arXiv ID]}
+  publisher={Zenodo},
+  doi={10.5281/zenodo.24945689},
+  url={https://doi.org/10.5281/zenodo.24945689}
 }
 ```
 
